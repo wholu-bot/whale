@@ -1,0 +1,18 @@
+[package]
+name = "whale-packer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Obfuscating packer for whale data payloads (RLE + XOR keystream)"
+license-file = "../../../LICENSE"
+publish = false
+
+[[bin]]
+name = "whale_packer"
+path = "src/main.rs"
+
+[lib]
+name = "whale_packer"
+path = "src/lib.rs"
+
+[dependencies]

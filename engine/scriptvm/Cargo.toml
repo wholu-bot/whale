@@ -1,0 +1,15 @@
+[package]
+name = "whale-scriptvm"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Safe Rust port of Whale's Elan bytecode verifier, serializer/deserializer and stack VM"
+publish = false
+
+
+[lib]
+# staticlib is the opt-in engine bridge (WHALE_SCRIPTVM_RUST_BRIDGE); rlib
+# keeps the crate testable in plain Rust.
+name = "whale_scriptvm_rust"
+crate-type = ["staticlib", "rlib"]
+path = "src/lib.rs"

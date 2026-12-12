@@ -1,0 +1,14 @@
+[package]
+name = "whale-animation"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Safe Rust port of Whale animation: skeleton, clips, sampler, pose blending, player, IK, graph and motion matching core"
+publish = false
+
+
+[lib]
+# staticlib is the opt-in engine bridge; rlib keeps the crate testable in plain Rust.
+name = "whale_animation_rust"
+crate-type = ["staticlib", "rlib"]
+path = "src/lib.rs"

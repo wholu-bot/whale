@@ -1,0 +1,15 @@
+[package]
+name = "whale-particles"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Safe Rust port of Whale CPU particles"
+publish = false
+
+
+[lib]
+# staticlib is the opt-in engine bridge (WHALE_PARTICLES_RUST_BRIDGE); rlib
+# keeps the crate testable in plain Rust.
+name = "whale_particles_rust"
+crate-type = ["staticlib", "rlib"]
+path = "src/lib.rs"

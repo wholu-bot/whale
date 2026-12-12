@@ -1,0 +1,45 @@
+[workspace]
+members = [
+    "engine/safety",
+    "tools/rs/asset-audit",
+    "tools/rs/packer",
+    "engine/ecs",
+    "engine/automation",
+    "engine/relay",
+    "engine/core",
+    "engine/scriptvm",
+    "engine/reflection",
+    "engine/material",
+    "engine/net",
+    "engine/audio",
+    "engine/animation",
+    "engine/cloth",
+    "engine/particles",
+    "engine/scene",
+    "engine/physics",
+]
+default-members = [
+    "engine/safety",
+    "tools/rs/asset-audit",
+    "tools/rs/packer",
+    "engine/ecs",
+    "engine/automation",
+    "engine/relay",
+    "engine/core",
+    "engine/scriptvm",
+    "engine/reflection",
+    "engine/material",
+    "engine/net",
+    "engine/audio",
+    "engine/animation",
+    "engine/cloth",
+    "engine/particles",
+    "engine/scene",
+    "engine/physics",
+]
+resolver = "3"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = true
